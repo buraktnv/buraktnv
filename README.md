@@ -12,11 +12,10 @@
 
 | Repository | What it is | Stack |
 |---|---|---|
-| [**planner**](https://github.com/buraktnv/planner) | Local-first Markdown + Git project planner with a built-in **MCP server** so coding agents collaborate on the same plan | Next.js, TypeScript, MCP |
-| [**FinanceLens**](https://github.com/buraktnv/FinanceLens) | Full-stack personal finance & multi-currency portfolio tracker monorepo with separate API & web GitHub Actions CI | Next.js 16, NestJS 11, Prisma 7, PostgreSQL / Supabase |
-| [**ocr_project_example**](https://github.com/buraktnv/ocr_project_example) | Fully client-side browser OCR workspace with self-hosted WASM worker, interactive bounding boxes, confidence scores & CSV/JSON export | Next.js 16, TypeScript, Tesseract.js (WASM) |
+| [**FinanceLens**](https://github.com/buraktnv/FinanceLens) | Full-stack personal finance & multi-currency portfolio tracker monorepo with 36 test suites and automated API & web CI | Next.js 16, NestJS 11, Prisma 7, PostgreSQL / Supabase |
+| [**planner**](https://github.com/buraktnv/planner) | Local-first Markdown + Git project planner with a built-in **MCP server** and 88 test suites so coding agents collaborate on the same plan | Next.js, TypeScript, MCP, Vitest |
+| [**ocr_project_example**](https://github.com/buraktnv/ocr_project_example) ([Live Demo](https://ocr-project-example.vercel.app)) | Fully client-side browser OCR workspace with self-hosted WASM worker, interactive bounding boxes, confidence scores & CSV/JSON export | Next.js 16, TypeScript, Tesseract.js (WASM) |
 | [**tradlia-client**](https://github.com/buraktnv/tradlia-client) | B2B marketplace storefront & 13-section seller dashboard demo with smart basket, multi-seller catalog & analytics | Next.js 15, React 19, TypeScript, Tailwind CSS 4, Recharts |
-| [**sustainibility**](https://github.com/buraktnv/sustainibility) | Bilingual (EN / TR) corporate web application with schema-validated contact flow | Next.js 16, React 19, TypeScript, Zod |
 
 ---
 
